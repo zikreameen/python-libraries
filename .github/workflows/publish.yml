@@ -3,7 +3,7 @@ name: Publish zeaipc to PyPI
 on:
   workflow_dispatch:
   push:
-    tags: ["v*"]
+    branches: ["main"]
 
 jobs:
   publish:
