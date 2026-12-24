@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zeaipc"
+version = "0.1.0"
+description = "Official Python SDK for ZikriyonAI and ZEAIPC developer tools"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Arman Ansari", email = "support@zeaipc.in" }]
+keywords = ["zeaipc", "zikriyonai", "ai", "llm", "chatbot", "sdk"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://zikriyonai.zeaipc.in"
+Documentation = "https://zikriyonai.zeaipc.in/keys"
+Repository = "https://github.com/zikreameen/zeaipc-py"
+
+[tool.setuptools.packages.find]
+include = ["zeaipc*"]
